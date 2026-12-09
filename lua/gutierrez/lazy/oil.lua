@@ -1,5 +1,5 @@
 return {
-    "gabriGutiz/oil.nvim",
+    "gabriGutiz/oil.nvim", -- use my version that does not ask for confirmation when dangerous operations were made (flag skip_confirm)
     version = "*",
     opts = {
         default_file_explorer = true,
