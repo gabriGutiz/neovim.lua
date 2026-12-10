@@ -5,8 +5,7 @@ require("gutierrez.temp_file")
 local g = vim.g
 local opt = vim.opt
 
-vim.cmd.colorscheme("rose-pine-moon")
--- vim.cmd.colorscheme("neomodern")
+vim.cmd.colorscheme("rose-pine")
 
 g.netrw_browse_split = 0
 g.netrw_banner = 0
