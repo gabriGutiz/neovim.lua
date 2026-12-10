@@ -1,3 +1,6 @@
+vim.g.lazygit_floating_window_scaling_factor = 1
+vim.g.lazygit_floating_window_winblend = 0
+
 return {
     "kdheepak/lazygit.nvim",
     cmd = {
