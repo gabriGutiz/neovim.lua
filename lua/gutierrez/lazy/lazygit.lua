@@ -14,6 +14,8 @@ return {
         "nvim-lua/plenary.nvim",
     },
     keys = {
-        { "<leader>lg", "<cmd>LazyGit<cr>", desc = "LazyGit" }
+        { "<leader>lg", "<cmd>LazyGit<cr>", desc = "LazyGit" },
+        { "<leader>gf", "<cmd>LazyGitFilterCurrentFile<cr>", desc = "LazyGit" },
+        { "<leader>gh", "<cmd>LazyGitFilter<cr>", desc = "LazyGit" },
     }
 }
